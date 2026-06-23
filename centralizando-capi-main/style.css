@@ -1,0 +1,14 @@
+body {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    height: 700px;           
+    background-color: aqua;
+    border: 2px solid black;
+}
+
+img {
+    width: 500px;
+    height: auto;
+    border: 2px solid black;
+}
